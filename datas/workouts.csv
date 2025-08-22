@@ -1,0 +1,361 @@
+date,exercise,time,calories
+2025-02-01,Leg PressHip Abduction,52,520
+2025-02-01,Hamstring Curls,47,470
+2025-02-01,Leg Press,57,627
+2025-02-01,Lunges,53,583
+2025-02-01,Squats,58,580
+2025-02-04,Dips,53,530
+2025-02-04,Horizontal Draw,53,583
+2025-02-04,Lateral Raise,48,528
+2025-02-04,Reverse Fly,45,450
+2025-02-04,Curl Biceps,53,530
+2025-02-07,Running,42,462
+2025-02-07,Cycling,31,310
+2025-02-07,Butt Kicks,53,583
+2025-02-07,Jumping Jacks,39,390
+2025-02-07,Mountain ClimbersSkipping,40,440
+2025-02-10,Hamstring Curls,45,495
+2025-02-10,Calf Raises,45,450
+2025-02-10,Lunges,37,407
+2025-02-10,Deadlift,50,500
+2025-02-10,Leg PressHip Abduction,57,570
+2025-02-13,Pull-ups,46,506
+2025-02-13,Dips,51,510
+2025-02-13,Push-ups,46,460
+2025-02-13,Bench Press,47,470
+2025-02-13,Curl Biceps,49,539
+2025-02-16,Cycling,46,506
+2025-02-16,Burpees,56,616
+2025-02-16,Mountain ClimbersSkipping,41,451
+2025-02-16,Butt Kicks,44,440
+2025-02-16,Jumping Jacks,59,590
+2025-02-19,Leg Press,50,500
+2025-02-19,Deadlift,55,605
+2025-02-19,Calf Raises,58,638
+2025-02-19,Leg PressHip Abduction,54,540
+2025-02-19,Hamstring Curls,49,539
+2025-02-22,Rowing,48,528
+2025-02-22,Push-ups,48,480
+2025-02-22,Reverse Fly,50,500
+2025-02-22,Curl Biceps,59,649
+2025-02-22,Pull-ups,45,450
+2025-02-25,Burpees,59,649
+2025-02-25,Jumping Jacks,59,649
+2025-02-25,Squat jumps,31,341
+2025-02-25,Mountain ClimbersSkipping,39,390
+2025-02-25,Lunges,46,460
+2025-02-28,Squats,46,506
+2025-02-28,Hamstring Curls,55,605
+2025-02-28,Leg Press,59,649
+2025-02-28,Lunges,34,374
+2025-02-28,Deadlift,50,500
+2025-03-03,Curl Biceps,53,583
+2025-03-03,Reverse Fly,51,561
+2025-03-03,Horizontal Draw,50,500
+2025-03-03,Rowing,59,649
+2025-03-03,Pull-ups,46,460
+2025-03-06,Cycling,37,370
+2025-03-06,Plank Jacks,59,590
+2025-03-06,Mountain ClimbersSkipping,48,528
+2025-03-06,Burpees,31,341
+2025-03-06,Running,46,506
+2025-03-09,Calf Raises,55,605
+2025-03-09,Leg Extensions,46,460
+2025-03-09,Leg Press,52,572
+2025-03-09,Squats,49,490
+2025-03-09,Leg PressHip Abduction,45,450
+2025-03-12,Rowing,52,520
+2025-03-12,Bench Press,46,506
+2025-03-12,Horizontal Draw,51,561
+2025-03-12,Reverse Fly,48,528
+2025-03-12,Lateral Raise,46,460
+2025-03-15,Butt Kicks,39,390
+2025-03-15,Mountain ClimbersSkipping,56,560
+2025-03-15,Squat jumps,48,528
+2025-03-15,Cycling,41,451
+2025-03-15,Running,32,320
+2025-03-18,Leg PressHip Abduction,50,500
+2025-03-18,Squats,49,490
+2025-03-18,Lunges,46,506
+2025-03-18,Leg Press,47,470
+2025-03-18,Leg Extensions,47,517
+2025-03-21,Pull-ups,47,470
+2025-03-21,Horizontal Draw,55,605
+2025-03-21,Push-ups,48,528
+2025-03-21,Rowing,48,528
+2025-03-21,Military Press,54,540
+2025-03-24,Mountain ClimbersSkipping,44,484
+2025-03-24,Burpees,48,528
+2025-03-24,Lunges,41,410
+2025-03-24,Running,53,583
+2025-03-24,Butt Kicks,37,370
+2025-03-27,Squats,52,572
+2025-03-27,Hamstring Curls,48,480
+2025-03-27,Deadlift,58,580
+2025-03-27,Leg Press,49,539
+2025-03-27,Calf Raises,48,480
+2025-03-30,Curl Biceps,58,638
+2025-03-30,Rowing,50,550
+2025-03-30,Bench Press,53,583
+2025-03-30,Push-ups,53,530
+2025-03-30,Pull-ups,46,506
+2025-04-02,Running,49,490
+2025-04-02,Squat jumps,44,484
+2025-04-02,Butt Kicks,45,450
+2025-04-02,Lunges,55,550
+2025-04-02,Mountain ClimbersSkipping,52,520
+2025-04-05,Leg PressHip Abduction,54,594
+2025-04-05,Hamstring Curls,49,490
+2025-04-05,Leg Press,55,605
+2025-04-05,Calf Raises,59,649
+2025-04-05,Leg Extensions,53,530
+2025-04-08,Curl Biceps,49,490
+2025-04-08,Pull-ups,54,540
+2025-04-08,Lateral Raise,55,550
+2025-04-08,Military Press,45,495
+2025-04-08,Horizontal Draw,56,560
+2025-04-11,Plank Jacks,47,470
+2025-04-11,Burpees,59,649
+2025-04-11,Running,42,420
+2025-04-11,Squat jumps,58,580
+2025-04-11,Cycling,35,385
+2025-04-14,Hamstring Curls,46,460
+2025-04-14,Leg Press,51,510
+2025-04-14,Calf Raises,56,616
+2025-04-14,Deadlift,58,638
+2025-04-14,Leg Extensions,53,583
+2025-04-17,Bench Press,51,561
+2025-04-17,Curl Biceps,57,570
+2025-04-17,Horizontal Draw,50,550
+2025-04-17,Dips,54,540
+2025-04-17,Pull-ups,53,530
+2025-04-20,Plank Jacks,37,370
+2025-04-20,Squat jumps,34,340
+2025-04-20,Butt Kicks,54,540
+2025-04-20,Lunges,31,341
+2025-04-20,Cycling,44,484
+2025-04-23,Calf Raises,53,583
+2025-04-23,Leg Press,52,572
+2025-04-23,Leg Extensions,45,495
+2025-04-23,Hamstring Curls,57,570
+2025-04-23,Squats,50,500
+2025-04-26,Bench Press,56,560
+2025-04-26,Curl Biceps,57,627
+2025-04-26,Military Press,50,550
+2025-04-26,Dips,54,594
+2025-04-26,Lateral Raise,48,528
+2025-04-29,Lunges,49,539
+2025-04-29,Burpees,36,396
+2025-04-29,Jumping Jacks,49,539
+2025-04-29,Butt Kicks,31,310
+2025-04-29,Squat jumps,42,462
+2025-05-02,Leg Press,46,460
+2025-05-02,Leg PressHip Abduction,55,550
+2025-05-02,Squats,50,550
+2025-05-02,Lunges,42,462
+2025-05-02,Calf Raises,46,506
+2025-05-05,Military Press,50,550
+2025-05-05,Rowing,55,605
+2025-05-05,Reverse Fly,55,605
+2025-05-05,Bench Press,59,590
+2025-05-05,Curl Biceps,59,649
+2025-05-08,Burpees,36,360
+2025-05-08,Jumping Jacks,55,605
+2025-05-08,Squat jumps,48,528
+2025-05-08,Cycling,57,627
+2025-05-08,Lunges,59,649
+2025-05-11,Lunges,47,470
+2025-05-11,Leg Extensions,58,638
+2025-05-11,Squats,57,627
+2025-05-11,Leg Press,55,550
+2025-05-11,Leg PressHip Abduction,58,580
+2025-05-14,Push-ups,46,506
+2025-05-14,Horizontal Draw,50,500
+2025-05-14,Military Press,49,490
+2025-05-14,Curl Biceps,56,560
+2025-05-14,Reverse Fly,47,517
+2025-05-17,Running,40,400
+2025-05-17,Mountain ClimbersSkipping,54,540
+2025-05-17,Jumping Jacks,47,517
+2025-05-17,Plank Jacks,39,390
+2025-05-17,Lunges,56,560
+2025-05-20,Hamstring Curls,53,583
+2025-05-20,Leg Press,50,500
+2025-05-20,Deadlift,46,506
+2025-05-20,Leg PressHip Abduction,50,500
+2025-05-20,Squats,46,460
+2025-05-23,Military Press,53,530
+2025-05-23,Curl Biceps,48,528
+2025-05-23,Dips,54,540
+2025-05-23,Reverse Fly,46,460
+2025-05-23,Bench Press,48,480
+2025-05-26,Mountain ClimbersSkipping,50,550
+2025-05-26,Cycling,30,330
+2025-05-26,Burpees,36,360
+2025-05-26,Jumping Jacks,52,572
+2025-05-26,Squat jumps,55,605
+2025-05-29,Deadlift,50,500
+2025-05-29,Lunges,54,594
+2025-05-29,Leg Press,54,540
+2025-05-29,Squats,52,572
+2025-05-29,Hamstring Curls,48,480
+2025-06-01,Bench Press,58,580
+2025-06-01,Rowing,49,490
+2025-06-01,Pull-ups,53,530
+2025-06-01,Reverse Fly,57,627
+2025-06-01,Military Press,47,517
+2025-06-04,Plank Jacks,51,561
+2025-06-04,Lunges,59,590
+2025-06-04,Running,31,341
+2025-06-04,Jumping Jacks,53,530
+2025-06-04,Squat jumps,57,570
+2025-06-07,Squats,47,517
+2025-06-07,Leg PressHip Abduction,51,510
+2025-06-07,Leg Press,55,550
+2025-06-07,Leg Extensions,59,590
+2025-06-07,Calf Raises,52,572
+2025-06-10,Curl Biceps,57,627
+2025-06-10,Horizontal Draw,46,460
+2025-06-10,Rowing,57,570
+2025-06-10,Lateral Raise,54,540
+2025-06-10,Push-ups,48,528
+2025-06-13,Lunges,53,583
+2025-06-13,Cycling,35,385
+2025-06-13,Jumping Jacks,31,341
+2025-06-13,Burpees,54,540
+2025-06-13,Mountain ClimbersSkipping,46,506
+2025-06-16,Hamstring Curls,57,627
+2025-06-16,Lunges,53,530
+2025-06-16,Squats,49,539
+2025-06-16,Calf Raises,58,638
+2025-06-16,Deadlift,45,495
+2025-06-19,Lateral Raise,50,500
+2025-06-19,Bench Press,49,490
+2025-06-19,Curl Biceps,55,550
+2025-06-19,Horizontal Draw,51,510
+2025-06-19,Military Press,46,460
+2025-06-22,Burpees,46,506
+2025-06-22,Jumping Jacks,33,363
+2025-06-22,Lunges,59,590
+2025-06-22,Butt Kicks,41,410
+2025-06-22,Running,55,550
+2025-06-25,Deadlift,49,490
+2025-06-25,Leg PressHip Abduction,57,570
+2025-06-25,Leg Press,46,506
+2025-06-25,Squats,56,560
+2025-06-25,Lunges,54,540
+2025-06-28,Bench Press,54,540
+2025-06-28,Push-ups,47,517
+2025-06-28,Rowing,58,638
+2025-06-28,Military Press,57,570
+2025-06-28,Reverse Fly,50,550
+2025-07-01,Squat jumps,44,440
+2025-07-01,Jumping Jacks,58,580
+2025-07-01,Butt Kicks,36,396
+2025-07-01,Lunges,37,370
+2025-07-01,Burpees,36,360
+2025-07-04,Leg Extensions,55,605
+2025-07-04,Hamstring Curls,54,594
+2025-07-04,Deadlift,47,517
+2025-07-04,Leg Press,57,570
+2025-07-04,Squats,49,539
+2025-07-07,Curl Biceps,57,570
+2025-07-07,Dips,48,528
+2025-07-07,Push-ups,50,500
+2025-07-07,Rowing,51,561
+2025-07-07,Pull-ups,55,605
+2025-07-10,Running,35,350
+2025-07-10,Burpees,57,627
+2025-07-10,Lunges,37,407
+2025-07-10,Mountain ClimbersSkipping,58,580
+2025-07-10,Butt Kicks,50,550
+2025-07-13,Deadlift,51,510
+2025-07-13,Hamstring Curls,48,480
+2025-07-13,Lunges,52,520
+2025-07-13,Leg Press,58,638
+2025-07-13,Squats,55,550
+2025-07-16,Push-ups,47,470
+2025-07-16,Rowing,55,550
+2025-07-16,Reverse Fly,51,510
+2025-07-16,Curl Biceps,55,605
+2025-07-16,Pull-ups,59,649
+2025-07-19,Burpees,47,470
+2025-07-19,Mountain ClimbersSkipping,57,570
+2025-07-19,Jumping Jacks,30,300
+2025-07-19,Squat jumps,36,360
+2025-07-19,Lunges,38,380
+2025-07-22,Deadlift,48,480
+2025-07-22,Leg PressHip Abduction,48,480
+2025-07-22,Squats,45,495
+2025-07-22,Hamstring Curls,47,517
+2025-07-22,Calf Raises,45,450
+2025-07-25,Reverse Fly,58,580
+2025-07-25,Horizontal Draw,48,528
+2025-07-25,Curl Biceps,55,605
+2025-07-25,Dips,53,530
+2025-07-25,Push-ups,57,627
+2025-07-28,Jumping Jacks,49,490
+2025-07-28,Burpees,40,440
+2025-07-28,Running,52,572
+2025-07-28,Butt Kicks,50,500
+2025-07-28,Cycling,42,462
+2025-07-31,Leg PressHip Abduction,45,495
+2025-07-31,Squats,47,470
+2025-07-31,Leg Press,49,539
+2025-07-31,Deadlift,57,627
+2025-07-31,Leg Extensions,51,510
+2025-08-03,Pull-ups,55,550
+2025-08-03,Reverse Fly,46,460
+2025-08-03,Push-ups,50,550
+2025-08-03,Military Press,50,550
+2025-08-03,Lateral Raise,55,550
+2025-08-06,Squat jumps,52,520
+2025-08-06,Butt Kicks,35,350
+2025-08-06,Cycling,39,429
+2025-08-06,Plank Jacks,35,350
+2025-08-06,Running,33,363
+2025-08-09,Lunges,39,429
+2025-08-09,Leg Press,45,450
+2025-08-09,Deadlift,56,560
+2025-08-09,Squats,53,530
+2025-08-09,Leg Extensions,56,616
+2025-08-12,Horizontal Draw,46,506
+2025-08-12,Push-ups,48,528
+2025-08-12,Dips,52,572
+2025-08-12,Reverse Fly,56,560
+2025-08-12,Rowing,50,550
+2025-08-15,Butt Kicks,46,506
+2025-08-15,Plank Jacks,50,550
+2025-08-15,Lunges,30,330
+2025-08-15,Jumping Jacks,58,580
+2025-08-15,Burpees,43,473
+2025-08-18,Deadlift,59,649
+2025-08-18,Squats,55,605
+2025-08-18,Lunges,51,561
+2025-08-18,Leg Press,55,605
+2025-08-18,Leg Extensions,56,560
+2025-08-21,Pull-ups,53,583
+2025-08-21,Curl Biceps,46,460
+2025-08-21,Horizontal Draw,45,450
+2025-08-21,Reverse Fly,50,500
+2025-08-21,Push-ups,57,627
+2025-08-24,Burpees,34,340
+2025-08-24,Squat jumps,53,583
+2025-08-24,Plank Jacks,51,561
+2025-08-24,Jumping Jacks,56,560
+2025-08-24,Cycling,54,594
+2025-08-27,Hamstring Curls,52,572
+2025-08-27,Leg PressHip Abduction,57,570
+2025-08-27,Leg Press,56,560
+2025-08-27,Leg Extensions,54,540
+2025-08-27,Calf Raises,54,540
+2025-08-30,Bench Press,58,638
+2025-08-30,Rowing,56,560
+2025-08-30,Curl Biceps,48,480
+2025-08-30,Reverse Fly,55,605
+2025-08-30,Lateral Raise,47,517
+2025-09-02,Squat jumps,50,550
+2025-09-02,Lunges,51,510
+2025-09-02,Burpees,52,572
+2025-09-02,Cycling,31,310
+2025-09-02,Mountain ClimbersSkipping,34,374
