@@ -14,3 +14,5 @@ The project uses **object‑oriented design (OOP)** with **Pandas** for data han
 ## Preview
 ![Demo](assets/demo1.png)
 ![Demo](assets/demo2.png)
+![Python](https://img.shields.io/badge/Python-3.10-blue)
+![Streamlit](https://img.shields.io/badge/Framework-Streamlit-red)
